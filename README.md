@@ -31,6 +31,11 @@ I own the platform's day-to-day health across the API, the mobile apps, and the 
 
 ## Stack
 
-Go · Echo · PostgreSQL · Flutter · Next.js · GitLab CI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cpostgres%2Cflutter%2Cdart%2Cnextjs%2Cts%2Cgitlab&theme=dark">
+  <img src="https://skillicons.dev/icons?i=go%2Cpostgres%2Cflutter%2Cdart%2Cnextjs%2Cts%2Cgitlab&theme=light" alt="Go, PostgreSQL, Flutter, Dart, Next.js, TypeScript, GitLab CI">
+</picture>
+
+<sub>Also: Echo</sub>
 
 > Source code is private and owned by the client. This repository is a project overview.
